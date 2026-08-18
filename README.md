@@ -11,6 +11,6 @@ This is the LioTronic Theme for [Omarchy.org](https://omarchy.org), providing a 
 To install this theme, simply use the `omarchy-theme-install` command:
 
 ```bash
-omarchy-theme-install https://github.com/azeemsher788/LioTronic_Theme_Omarchy.git
+omarchy-theme-install https://github.com/azeemsher788/omarchy-liotronic-theme
 ```
 

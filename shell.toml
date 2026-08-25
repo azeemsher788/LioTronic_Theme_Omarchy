@@ -5,8 +5,8 @@
 [bar]
 # Alpha companions (where present) range from 0 (invisible) to 1 (opaque).
 background       = "#050b0d"
-background-alpha = 0.6
-text             = "#45e6ee"
+# background-alpha = 0.6
+text             = "#39c4cb"
 # Modules calling attention to themselves (recording, voxtype, alerts, updates)
 active           = "#ff0000"
 # Cross-axis size at font base-size 12. size-horizontal is the height of
